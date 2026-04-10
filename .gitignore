@@ -1,0 +1,16 @@
+## .NET
+bin/
+obj/
+publish/
+publish-standalone/
+
+## IDE
+.idea/
+.vs/
+*.user
+*.suo
+
+## OS
+Thumbs.db
+desktop.ini
+.DS_Store
