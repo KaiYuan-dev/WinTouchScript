@@ -1,5 +1,7 @@
 # WinTouchScript
 
+中文 | [English](README.en.md) | [日本語](README.ja.md)
+
 Windows 触摸板三指拖拽工具 —— 三指滑动触摸板即可选中文本，如同长按鼠标左键拖拽。
 
 ## 功能
